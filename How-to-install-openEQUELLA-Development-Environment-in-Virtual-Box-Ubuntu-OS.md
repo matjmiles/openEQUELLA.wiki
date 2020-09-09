@@ -23,11 +23,10 @@
 
 ***
 	
-Download Ubuntu Desktop Software
+### Download Ubuntu Desktop Software
 
-1.	Click here to download Ubuntu
- 
+1. Click here to download Ubuntu
 
-2.	Save the file to a location you will remember. You will need the install package later when you create the VM.
+2. Save the file to a location you will remember. You will need the install package later when you create the VM.
 
 
