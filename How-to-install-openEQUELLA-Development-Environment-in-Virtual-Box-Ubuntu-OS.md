@@ -40,5 +40,18 @@ Before installing Virtual Box on Windows 10 you must change turn of the Containe
 
 [[images/01 turn windows features off.jpg]]
 
+3. Now uncheck Containers and Hyper-V.
+
+[[images/02 turn off hyperV and containers.jpg]]
+
+Now you can download Oracle Virtual Box
+
+4. [Click here to download VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+
+5. Download the version for Windows hosts
+
+[[images/03 Download Virtual Box for Windows.jpg]]
+
+
 
 
