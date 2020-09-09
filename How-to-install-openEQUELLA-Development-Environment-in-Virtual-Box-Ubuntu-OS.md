@@ -1,6 +1,5 @@
 ### Contents
 
-* How to install openEQUELLA Development Environment in Virtual Box Ubuntu OS
 * Download Ubuntu Desktop Software
 * Install Oracle Virtual Box VM Software
 * Install sdkman to Run and Manage Java 8	
@@ -23,7 +22,7 @@
 
 ***
 	
-### Download Ubuntu Desktop Software
+### <a name="ubuntu">Download Ubuntu Desktop Software</a>
 
 1. Click here to download Ubuntu
 
