@@ -188,3 +188,46 @@ Now you can download Oracle Virtual Box
 6. In the terminal window type the following command. 
 
 `$ curl -s "https://get.sdkman.io" | bash`
+
+[[images/37 get curl.PNG]]
+
+7. You will get an error that curl is not install, but you can install it as prompted with the command. When prompted you will need to enter the administrator password you setup when you installed Ubuntu.
+
+`$ sudo apt install curl`
+
+[[images/38 run curl install.PNG]]
+
+8. Curl will be installed. Now you can rerun the command below to install sdkman. When installed the output will look like the screen below.
+
+`$ curl -s "https://get.sdkman.io" | bash`
+
+[[images/39 Install sdkman.PNG]]
+
+9. Now issue the command below.
+
+`$ source "$HOME/.sdkman/bin/sdkman-init.sh"`
+
+[[images/40 configure sdkman.PNG]]
+
+10. Now run the command below. If it returns an sdkman version number, the installation and configuration were successful.
+
+`$ sdk version`
+
+11. If sdkman was correctly installed, the output will look like the screen below.
+
+[[images/41 sdkman version.PNG]]
+
+12. Now it’s time to install Java 8 using sdkman. In order to do this you will want to list the Java versions available in sdkman by typing the command below. From the output of the screen we want the Java 8 version from java.net. You will need to scroll up a little bit to see the correct Java version highlighted below.
+
+`$ sdk list java`
+
+[[images/42 SDK list java.PNG]]
+
+13. Now that we have the correct version, we type the command as follows.
+
+`$ sdk install java 8.0.265-open`
+
+[[images/44 Install SDK java 8.PNG]]
+
+
+
