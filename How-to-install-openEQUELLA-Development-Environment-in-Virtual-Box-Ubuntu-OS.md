@@ -131,3 +131,23 @@ Now you can download Oracle Virtual Box
 
 [[images/22 who are you.PNG]]
 
+23. Let the installation run which will take a few minutes to complete.
+
+[[images/23 installing.PNG]]
+
+24. When prompted select Restart Now
+
+[[images/24 Installation complete.PNG]]
+
+25. At this screen, just click enter.
+
+[[images/25 Click enter.PNG]]
+
+26. Click on the account you created to login.
+
+[[images/26 Login.PNG]]
+
+27. Enter the password you created.
+
+[[images/27 Enter Pasword.PNG]]
+
