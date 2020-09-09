@@ -165,7 +165,26 @@ Now you can download Oracle Virtual Box
 
 30. Change the display to 1280 x 800
 
-[[images/30 Type displays.png]]
+[[images/32 Change displayto 1280 x 800.png]]
 
+### Install sdkman to Run and Manage Java 8
 
+1. From the applications waffle menu type “terminal” in the search box. 
 
+[[images/34 get terminal2.PNG]]
+
+2. Right click on the terminal icon and select “Add to Favorites”
+
+[[images/35 Add to favorites.PNG]]
+
+3. Click on the terminal icon.
+
+[[images/36 Open terminal.PNG]]
+
+4. Now that the terminal is launched, open up a browser window and [Click here to download sdkman](https://sdkman.io/install).
+
+5. This will show the commands to install sdkman and Java 8, but I will provide the commands below.
+
+6. In the terminal window type the following command. 
+
+`$ curl -s "https://get.sdkman.io" | bash`
