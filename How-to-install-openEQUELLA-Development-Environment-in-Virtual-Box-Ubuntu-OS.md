@@ -52,6 +52,15 @@ Now you can download Oracle Virtual Box
 
 [[images/03 Download Virtual Box for Windows.jpg]]
 
+6. Once downloaded click on and run the installation file.
 
+[[images/03 Download Virtual Box for Windows.jpg]]
 
+7. Complete the VirtualBox installation and start VirtualBox.
+
+[[images/05 finish install.PNG]]
+
+8. Click the “New” button to create a new VM.
+
+[[images/06 Add New VM.PNG]]
 
