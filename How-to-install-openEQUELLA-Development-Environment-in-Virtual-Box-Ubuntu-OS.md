@@ -111,3 +111,23 @@ Now you can download Oracle Virtual Box
 
 [[images/17 Select English.PNG]]
 
+18. Select Normal Installation
+
+[[images/18 Normal Install.PNG]]
+
+19. Select Erase disk and install Ubuntu. Note, this will not erase the hard disk of the host computer. It will simply use allocated disk space on the host computer.
+
+[[images/19 Install Type.PNG]]
+
+20. Press Continue.
+
+[[images/20 Continue install.PNG]]
+
+21. Select the appropriate time zone.
+
+[[images/21 Time Zone.PNG]]
+
+22. Set the name, computer name, username, and select an easy password you can remember. Require the password to login.
+
+[[images/22 who are you.PNG]]
+
