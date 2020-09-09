@@ -229,5 +229,15 @@ Now you can download Oracle Virtual Box
 
 [[images/44 Install SDK java 8.PNG]]
 
+14. Below is the output after installing the jdk.
 
+[[images/45 Install output.PNG]]
+
+15. Now type the command below to verify installation
+
+`$ java -version`
+
+[[images/46 Java version.PNG]]
+
+### Install Postgresql
 
