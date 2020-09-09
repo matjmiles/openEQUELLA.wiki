@@ -151,3 +151,21 @@ Now you can download Oracle Virtual Box
 
 [[images/27 Enter Pasword.PNG]]
 
+27. The installation is now complete.
+
+[[images/28 Installation complete.PNG]]
+
+28. Modify the display by clicking on the applications waffle menu
+
+[[images/29 Show applications.png]]
+
+29. Type displays in the applications search box. 
+
+[[images/30 Type displays.png]]
+
+30. Change the display to 1280 x 800
+
+[[images/30 Type displays.png]]
+
+
+
