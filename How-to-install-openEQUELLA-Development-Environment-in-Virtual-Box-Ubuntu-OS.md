@@ -64,3 +64,24 @@ Now you can download Oracle Virtual Box
 
 [[images/06 Add New VM.PNG]]
 
+9. Name the VM “ubu_equella”, type should be “Linux”, and version should be “Ubuntu (64-bit)”
+
+[[images/07 Name VM.PNG]]
+
+10. Set the memory size to at least 4 gigabytes. **Depending on your computer, it may not be able to handle more than this and will have to decrease the size**. Optimally 6 gigabytes would be better. If your VM fails to create, try lowering the amount of memory you allocate.
+
+[[images/08 Set Memory.PNG]]
+
+11. Select “Create a virtual hard disk now”
+
+[[images/09 Create Virtual Hard Disk.PNG]]
+
+12. Select VDI (VirtualBox Disk Image)
+
+[[images/09.5 Create Virtual Hard Disk2.PNG]]
+
+11. Select “Dynamically allocated”
+
+[[images/09.7 Dynamic Allocation.PNG]]
+
+
