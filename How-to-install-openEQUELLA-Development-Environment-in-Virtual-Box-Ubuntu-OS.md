@@ -96,5 +96,19 @@ Now you can download Oracle Virtual Box
 
 [[images/12 Start vm.PNG]]
 
+15. Add a Ubuntu Image.
 
+[[images/14 Add Ubuntu Image.PNG]]
+
+15. Browse to and select the Ubuntu install you downloaded earlier.
+
+[[images/15 choose ubuntu.PNG]]
+
+16. Install Ubuntu
+
+[[images/16 install ubuntu.PNG]]
+
+17. Select the appropriate language.
+
+[[images/17 Select English.PNG]]
 
