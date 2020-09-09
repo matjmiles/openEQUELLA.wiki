@@ -54,7 +54,7 @@ Now you can download Oracle Virtual Box
 
 6. Once downloaded click on and run the installation file.
 
-[[images/03 Download Virtual Box for Windows.jpg]]
+[[images/04 Run VB install.PNG]]
 
 7. Complete the VirtualBox installation and start VirtualBox.
 
@@ -83,5 +83,18 @@ Now you can download Oracle Virtual Box
 11. Select “Dynamically allocated”
 
 [[images/09.7 Dynamic Allocation.PNG]]
+
+12. Set disk size to at least 25 gigabytes.
+
+[[images/10 Set disk size.PNG]]
+
+13. The disk creation will take a few minutes to complete.
+
+[[images/11 Creating Disk.PNG]]
+
+14. Now that the VM has been created, click on Start -> Normal Start.
+
+[[images/12 Start vm.PNG]]
+
 
 
