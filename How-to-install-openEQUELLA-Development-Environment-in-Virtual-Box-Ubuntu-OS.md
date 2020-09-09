@@ -31,4 +31,14 @@
 
 2. Save the file to a location you will remember. You will need the install package later when you create the VM.
 
+### Install Oracle Virtual Box VM Software
+
+Before installing Virtual Box on Windows 10 you must change turn of the Containers and Hyper-V features.
+
+1. To do this click on the Windows Start Menu and type “Turn Windows” which should bring up the option you see below.
+2. Click on “Open.
+
+[[images/01 turn windows features off.jpg]]
+
+
 
