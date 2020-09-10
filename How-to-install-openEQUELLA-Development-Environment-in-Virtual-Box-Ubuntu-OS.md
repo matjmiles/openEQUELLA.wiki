@@ -519,8 +519,10 @@ Verify you are on currently on the develop branch.
 
 ### Import sbt project into Intellij
 
+1. An easy way to make sure your dependencies are updated is to open the openEquella Respository as an sbt project. Intellij will prompt you to update your dependencies. To do this launch Intellij and click on “Open or Import.”
 
+[[images/intellij/01 import proj.png]]
 
-
+2. Navigate to build.sbt and click ok.
 
 
