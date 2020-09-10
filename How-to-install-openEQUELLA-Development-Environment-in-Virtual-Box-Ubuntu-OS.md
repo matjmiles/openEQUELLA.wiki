@@ -465,10 +465,10 @@ output: `Generating public/private rsa key pair.`
 [[images/clone/01 get code.png]]
 
 2. From the command line:
-&amp;a. Navigate to your home directory.
-&amp;b. Create a directory where you will store your git repositories
-&amp;c. Configure your git name and email
-&amp;d. Clone the openEquella repository
+a. Navigate to your home directory.
+b. Create a directory where you will store your git repositories
+c. Configure your git name and email
+d. Clone the openEquella repository
 
 `$ cd /home/developer`
 `$ mkdir git_proj`
