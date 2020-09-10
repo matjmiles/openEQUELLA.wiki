@@ -326,4 +326,24 @@ The output will look like this.
 
 [[images/pgadmin 01-1 login.PNG]]
 
+8. Right click on Servers -> Create -> Server
 
+[[images/pgadmin 02 server add.PNG]]
+
+9. Add name to General tab.
+
+[[images/pgadmin 03 Add Name.PNG]]
+
+10. Fill out the fields in the Connection tab.
+
+[[images/pgadmin 04 Add Connection.PNG]]
+
+11. Right click on the Login/Group Roles icon.
+
+[[images/pgadmin 05 Add User.PNG]]
+
+12. On the General tab type “equellauser” for the Name field.
+
+[[images/pgadmin 05 Add User Name gen.PNG]]
+
+13. On the Definition tab enter the password.
