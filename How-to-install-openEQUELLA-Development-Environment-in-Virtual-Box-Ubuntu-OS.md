@@ -354,4 +354,40 @@ The output will look like this.
 
 [[images/pgadmin 05 Add Role.PNG]]
 
+15. Right click on the Databases icon => Create => Database.
+
+[[images/pgadmin 06 Add Database.PNG]]
+
+16. On the General tab type “equella” for Database field and select “equellauser” from the owner dropdown. Then click save.
+
+[[images/pgadmin 07 Add Database name.PNG]]
+
+### Install libtinfo5
+
+1. Libtinfo5 is sometimes missing from the build.
+
+`$ sudo apt install libtinfo5`
+
+### Install npm
+
+`$ sudo apt install npm`
+
+### Install Nodejs
+
+1. Nodejs is necessary for the project
+
+`$ sudo apt install nodejs`
+
+### Install ImageMagick
+
+1. Open a terminal window and type the following.
+
+`$ sudo apt update`
+
+2. Make note of the location where ImageMagick was installed.
+
+`$ whereis convert`
+
+[[images/im 01 magick.png]]
+
 
