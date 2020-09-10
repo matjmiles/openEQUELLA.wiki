@@ -471,6 +471,8 @@ c. Configure your git name and email
 d. Clone the openEquella repository
 
 `$ cd /home/developer`
+`$ mkdir git_proj`
+
 
 
 
