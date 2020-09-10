@@ -476,5 +476,31 @@ d. Clone the openEquella repository
 `$ git config --global user.email matjmiles@gmail.com`
 `$ git clone git@github.com:matjmiles/openEQUELLA.git `
 
+[[images/clone/03 clone2.png]]
+
+### Install SBT
+
+SBT is used to make the project. Because we installed sdkman to install Java, we can also use sdkman to install SBT, follow the commands below.
+
+`$ sdkman install sbt`
+
+###Create a New Branch of openEQUELLA in Git
+
+1. It’s best not to make changes directly to the develop branch. So create a new branch in Git.
+
+Verify you are on currently on the develop branch.
+
+`$ git branch --show-current`
+
+[[images/clone/05 git ssh.png]]
+
+Associate the originating openEQUELLA repo with your fork.
+
+`$ git remote add upstream git@github.com:apereo/openEQUELLA.git`
+
+Verify you are using SSH and have the upstream repository set.
+
+`$ git remote -v`
+
 
 
