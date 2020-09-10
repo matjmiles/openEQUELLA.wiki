@@ -347,3 +347,182 @@ The output will look like this.
 [[images/pgadmin 05 Add User Name gen.PNG]]
 
 13. On the Definition tab enter the password.
+
+[[images/pgadmin 05 Add password.PNG]]
+
+14. On the Privileges tab make sure and enable login.
+
+[[images/pgadmin 05 Add Role.PNG]]
+
+15. Right click on the Databases icon => Create => Database.
+
+[[images/pgadmin 06 Add Database.PNG]]
+
+16. On the General tab type “equella” for Database field and select “equellauser” from the owner dropdown. Then click save.
+
+[[images/pgadmin 07 Add Database name.PNG]]
+
+### Install libtinfo5
+
+1. Libtinfo5 is sometimes missing from the build.
+
+`$ sudo apt install libtinfo5`
+
+### Install npm
+
+`$ sudo apt install npm`
+
+### Install Nodejs
+
+Nodejs is necessary for the project
+
+`$ sudo apt install nodejs`
+
+### Install ImageMagick
+
+1. Open a terminal window and type the following.
+
+`$ sudo apt update`
+
+2. Make note of the location where ImageMagick was installed.
+
+`$ whereis convert`
+
+[[images/im 01 magick.png]]
+
+### Install Git
+
+Run the command. (Some of these instructions were copied directly from GitHub Docs.)
+[Click here for Github docs](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+
+`$ sudo apt-get install git`
+
+### Install Intellij
+
+`$ sudo snap install intellij-idea-educational --classic`
+
+### Generate an SSH key and Add it to the ssh-agent
+
+1. Ask for access to the BYUI openEquella repository in GitHub or fork your own branch.
+
+2. Generate a new SSH key (this is necessary to check the code in and out from GitHub. Open a terminal and run the command below.
+
+`$ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
+
+output: `Generating public/private rsa key pair.`
+
+3. When you're prompted to "Enter a file in which to save the key," press Enter. This accepts the default file location.
+
+`> Enter a file in which to save the key (/home/you/.ssh/id_rsa): [Press enter]`
+
+4. At the prompt, type a secure passphrase. For more information, [see "Working with SSH key passphrases".](https://docs.github.com/en/articles/working-with-ssh-key-passphrases)
+
+`> Enter passphrase (empty for no passphrase): [Type a passphrase]`
+`> Enter same passphrase again: [Type passphrase again]`
+
+5. Now you just add the SSH key to the ssh-agent. To do this start the ssh agent in the background.
+
+`$ eval "$(ssh-agent -s)"`
+`> Agent pid 59566`
+
+6. Now add the SSH private key to the ssh-agent. Use the same name that you specified in step four (id_rsa)
+
+`$ ssh-add ~/.ssh/id_rsa`
+`> Enter passphrase for /home/developer/.ssh/id_rsa`
+
+### Add the ssh key to your openEQUELLA GitHub Repository
+
+1. Navigate to your .ssh directory and type the following:
+
+`$ cat id_rsa.pub`
+
+[[images/github/02 copy key.png]]
+
+2. Highlight the ssh key, right click and select “copy”.
+
+[[images/github/03 copy key2.png]]
+
+3. Login to your GitHub account and go to the openEQUELLA GitHub repository. Then right click on the profile icon in the upper right hand corner of the screen and select “Settings”
+
+[[images/github/01 settings.png]]
+
+4. Click on SSH and GPG keys.
+
+[[images/github/04 copy key2.png]]
+
+5. Click on the “New SSH Key” button.
+
+[[images/github/06 new key.png]]
+
+6. Give the ssh key a name, and past the key into the Key field. Then click the “Add SSH key” button.
+
+[[images/github/07 paste key.png]]
+
+### Clone the openEQUELLA Repository
+
+1. Navigate to the home page of the openEQUELLA repository and click on the green “Code” button. Then copy the git command to “Clone with SSH”.
+
+[[images/clone/01 get code.png]]
+
+2. From the command line:
+a. Navigate to your home directory.
+b. Create a directory where you will store your git repositories
+c. Configure your git name and email
+d. Clone the openEquella repository
+
+`$ cd /home/developer`
+`$ mkdir git_proj`
+`$ git config --global user.name “mjm”`
+`$ git config --global user.email matjmiles@gmail.com`
+`$ git clone git@github.com:matjmiles/openEQUELLA.git `
+
+[[images/clone/03 clone2.png]]
+
+### Install SBT
+
+SBT is used to make the project. Because we installed sdkman to install Java, we can also use sdkman to install SBT, follow the commands below.
+
+`$ sdkman install sbt`
+
+###Create a New Branch of openEQUELLA in Git
+
+1. It’s best not to make changes directly to the develop branch. So create a new branch in Git.
+
+Verify you are on currently on the develop branch.
+
+`$ git branch --show-current`
+
+[[images/clone/05 git ssh.png]]
+
+2. Associate the originating openEQUELLA repo with your fork.
+
+`$ git remote add upstream git@github.com:apereo/openEQUELLA.git`
+
+3. Verify you are using SSH and have the upstream repository set.
+
+`$ git remote -v`
+
+[[images/clone/05 git ssh.png]]
+
+4. Make sure your develop branch is up to date.
+
+`$ git pull`
+`$ git push`
+
+5. Create the new branch and switch to the new branch in a single command.
+
+`git checkout -b enhancement1`
+
+[[images/clone/06 git new branch.png]]
+
+`git remote set-url origin git@github.com:matjmiles/openEQUELLA.git`
+
+### Import sbt project into Intellij
+
+1. An easy way to make sure your dependencies are updated is to open the openEquella Respository as an sbt project. Intellij will prompt you to update your dependencies. To do this launch Intellij and click on “Open or Import.”
+
+[[images/intellij/01 import proj.png]]
+
+2. Navigate to build.sbt and click ok.
+
+
