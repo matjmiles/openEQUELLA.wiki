@@ -525,4 +525,71 @@ Verify you are on currently on the develop branch.
 
 2. Navigate to build.sbt and click ok.
 
+[[images/intellij/02 sbt file.png]]
+
+3. Click “Open as Project”
+
+[[images/intellij/03 open as project.png]]
+
+4. If you have messages in the Event Log prompting you to update dependencies, go ahead and update them.
+
+### Compile and Run openEQUELLA Server
+
+1. In order to compile you will probably. If you don't have enough RAM on your host OS, please bring your max heap config down to 3G ( 3072 via the -mem in **.sbtopts** ). 
+
+NOTE:  You cannot see **.sbtopts** from the file manager. You must access the file from a terminal windows. Navigate to the openEquella directory and type the command below.
+
+[[images/intellij/04 sbtopts.png]]
+
+2. Change the value of –mem to 2048 then cntr + o to save changes to the file. Then cntr + x to close the file.
+
+[[images/intellij/05 set mem.png]]
+
+3. cd to the {Equella repo} directory then run the command below.
+
+`$ sbt installerZip`
+
+4. Run the commands in the following order. 
+
+`Sbt:Equella> compile`
+`Sbt:Equella> prepareDevConfig`
+
+5. (not in the sbt shell) access the Dev/learningedge-config folder using the file manager, and update **hibernate.properties** and **mandatory-config.properties** to match your environment (postgresql database and admin.url. You can edit the files by right clicking on each one and selected “Open With Text Editor.”
+
+**hibernate.properties**
+[[images/intellij/07 hibernate config.png]]
+
+**mandatory-config.properties**
+[[images/intellij/08 mand config.png]]
+
+6. Go back to a terminal window and navigate to the root directory of the repository and type the command below.
+
+`$ sbt equellaserver/run`
+
+7. The Equella server has successfully started when the output from the terminal looks like the screen below.
+
+[[images/intellij/09 equella server start.png]]
+
+8. Access the URL you set for the admin.url in mandatory-config.properties in the browser. In this case I have set the admin.url to http://localhost:8080. Complete the setup screen (arbitrary values for email / smtp servers are ok).
+
+[[images/postgresql/eq 01 install.png]]
+
+9. You may have to wait a few minutes at this screen. If the screen does not refresh after 30 minutes, you may need to manually refresh.
+
+[[images/postgresql/eq 02 install.png]]
+
+10. On this screen click on the “Initialize Database” button.
+
+[[images/postgresql/eq 03 initialize.png]]
+
+11. You may have to wait 15 minutes or more on this screen. If after 30 minutes the screen does not change, shutdown the equellaserver process from the terminal and restart.
+
+[[images/postgresql/eq 04 initialize.png]]
+
+12. Once in the server admin pages, click here to download the institution below to your local machine.[Click here to download institution file](vanilla-scrubbed-institution-2020.1.0 (2020.1.0-Stable.OSE)-20200909.tgz)
+ 
+
+
+
+
 
