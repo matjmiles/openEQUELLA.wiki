@@ -241,3 +241,41 @@ Now you can download Oracle Virtual Box
 
 ### Install Postgresql
 
+1. You can install PostgreSQL in a variety of ways. I will provide a set of instructions that can be referenced here:[Click to view PostgreSQL instructions from computing for geeks.](https://computingforgeeks.com/install-postgresql-12-on-ubuntu/)
+
+2. Run the following command below from a command prompt. You will be prompted for your administrator password.
+
+`$ sudo apt update`
+`$ sudo apt -y install vim bash-completion wget`
+`$ sudo apt -y upgrade`
+
+3. You must reboot whenever you upgrade.
+
+`$ sudo reboot`
+
+4. Now add the repository.
+
+`$ wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -`
+
+5. Install postgresql
+
+`$ sudo apt update`
+`$ sudo apt -y install postgresql-12 postgresql-client-12 postgresql-contrib-12`
+
+6. Check to see that you can connect to postgresql using psql.
+
+`$ sudo -u postgres psql -c "SELECT version();"`
+
+[[images/pg 01 check version.png]]
+
+7. Set the password for the use postgres. To do this follow the commands below.
+
+`$ sudo -u postgres psql postgres`
+`# \password postgres`
+
+The output will look like this.
+
+[[images/postgresql/01 change postgres password.png]]
+
+
+
