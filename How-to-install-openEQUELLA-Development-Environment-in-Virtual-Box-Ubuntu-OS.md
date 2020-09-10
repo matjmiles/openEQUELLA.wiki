@@ -347,3 +347,11 @@ The output will look like this.
 [[images/pgadmin 05 Add User Name gen.PNG]]
 
 13. On the Definition tab enter the password.
+
+[[images/pgadmin 05 Add password.PNG]]
+
+14. On the Privileges tab make sure and enable login.
+
+[[images/pgadmin 05 Add Role.PNG]]
+
+
