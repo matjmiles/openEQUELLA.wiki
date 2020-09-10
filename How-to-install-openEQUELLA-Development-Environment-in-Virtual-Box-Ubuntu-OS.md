@@ -415,5 +415,28 @@ output: `Generating public/private rsa key pair.`
 
 `> Enter a file in which to save the key (/home/you/.ssh/id_rsa): [Press enter]`
 
+4. At the prompt, type a secure passphrase. For more information, [see "Working with SSH key passphrases".](https://docs.github.com/en/articles/working-with-ssh-key-passphrases)
+
+`> Enter passphrase (empty for no passphrase): [Type a passphrase]`
+`> Enter same passphrase again: [Type passphrase again]`
+
+5. Now you just add the SSH key to the ssh-agent. To do this start the ssh agent in the background.
+
+`$ eval "$(ssh-agent -s)"`
+`> Agent pid 59566`
+
+6. Now add the SSH private key to the ssh-agent. Use the same name that you specified in step four (id_rsa)
+
+`$ ssh-add ~/.ssh/id_rsa`
+`> Enter passphrase for /home/developer/.ssh/id_rsa`
+
+### Add the ssh key to your openEQUELLA GitHub Repository
+
+1. Navigate to your .ssh directory and type the following:
+
+`$ cat id_rsa.pub`
+
+
+
 
 
