@@ -494,13 +494,33 @@ Verify you are on currently on the develop branch.
 
 [[images/clone/05 git ssh.png]]
 
-Associate the originating openEQUELLA repo with your fork.
+2. Associate the originating openEQUELLA repo with your fork.
 
 `$ git remote add upstream git@github.com:apereo/openEQUELLA.git`
 
-Verify you are using SSH and have the upstream repository set.
+3. Verify you are using SSH and have the upstream repository set.
 
 `$ git remote -v`
+
+[[images/clone/05 git ssh.png]]
+
+4. Make sure your develop branch is up to date.
+
+`$ git pull`
+`$ git push`
+
+5. Create the new branch and switch to the new branch in a single command.
+
+`git checkout -b enhancement1`
+
+[[images/clone/06 git new branch.png]]
+
+`git remote set-url origin git@github.com:matjmiles/openEQUELLA.git`
+
+### Import sbt project into Intellij
+
+
+
 
 
 
