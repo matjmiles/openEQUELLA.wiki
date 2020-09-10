@@ -474,7 +474,7 @@ d. Clone the openEquella repository
 `$ mkdir git_proj`
 `$ git config ¬--global user.name “mjm”`
 `$ git config --global user.email matjmiles@gmail.com`
-`$ git clone git@github.com:matjmiles/openEQUELLA.git `
+`$ git clone git@github.com:matjmiles/openEQUELLA.git` 
 
 
 
