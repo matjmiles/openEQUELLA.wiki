@@ -374,7 +374,7 @@ The output will look like this.
 
 ### Install Nodejs
 
-1. Nodejs is necessary for the project
+Nodejs is necessary for the project
 
 `$ sudo apt install nodejs`
 
@@ -389,5 +389,31 @@ The output will look like this.
 `$ whereis convert`
 
 [[images/im 01 magick.png]]
+
+### Install Git
+
+Run the command. (Some of these instructions were copied directly from GitHub Docs.)
+[Click here for Github docs](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+
+`$ sudo apt-get install git`
+
+### Install Intellij
+
+`$ sudo snap install intellij-idea-educational --classic`
+
+### Generate an SSH key and Add it to the ssh-agent
+
+1. Ask for access to the BYUI openEquella repository in GitHub or fork your own branch.
+
+2. Generate a new SSH key (this is necessary to check the code in and out from GitHub. Open a terminal and run the command below.
+
+`$ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
+
+output: `Generating public/private rsa key pair.`
+
+3. When you're prompted to "Enter a file in which to save the key," press Enter. This accepts the default file location.
+
+`> Enter a file in which to save the key (/home/you/.ssh/id_rsa): [Press enter]`
+
 
 
