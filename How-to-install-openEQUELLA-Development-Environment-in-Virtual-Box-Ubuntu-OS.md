@@ -453,3 +453,28 @@ output: `Generating public/private rsa key pair.`
 5. Click on the “New SSH Key” button.
 
 [[images/github/06 new key.png]]
+
+6. Give the ssh key a name, and past the key into the Key field. Then click the “Add SSH key” button.
+
+[[images/github/07 paste key.png]]
+
+### Clone the openEQUELLA Repository
+
+1. Navigate to the home page of the openEQUELLA repository and click on the green “Code” button. Then copy the git command to “Clone with SSH”.
+
+[[images/clone/01 get code.png]]
+
+2. From the command line:
+&amp;a. Navigate to your home directory.
+&amp;b. Create a directory where you will store your git repositories
+&amp;c. Configure your git name and email
+&amp;d. Clone the openEquella repository
+
+`$ cd /home/developer`
+`$ mkdir git_proj`
+`$ git config ¬--global user.name “mjm”`
+`$ git config --global user.email matjmiles@gmail.com`
+`$ git clone git@github.com:matjmiles/openEQUELLA.git `
+
+
+
