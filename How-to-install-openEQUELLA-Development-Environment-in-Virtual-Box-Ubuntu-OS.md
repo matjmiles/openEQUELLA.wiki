@@ -470,11 +470,11 @@ b. Create a directory where you will store your git repositories
 c. Configure your git name and email
 d. Clone the openEquella repository
 
-`$ cd /home/developer
-$ mkdir git_proj
-$ git config ¬--global user.name “mjm”
-$ git config --global user.email matjmiles@gmail.com
-$ git clone git@github.com:matjmiles/openEQUELLA.git` 
+`$ cd /home/developer`
+`$ mkdir git_proj`
+`$ git config --global user.name “mjm”`
+`$ git config --global user.email matjmiles@gmail.com`
+`$ git clone git@github.com:matjmiles/openEQUELLA.git `
 
 
 
