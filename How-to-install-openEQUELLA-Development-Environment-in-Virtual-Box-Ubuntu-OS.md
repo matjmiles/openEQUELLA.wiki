@@ -436,7 +436,20 @@ output: `Generating public/private rsa key pair.`
 
 `$ cat id_rsa.pub`
 
+[[images/github/02 copy key.png]]
 
+2. Highlight the ssh key, right click and select “copy”.
 
+[[images/github/03 copy key2.png]]
 
+3. Login to your GitHub account and go to the openEQUELLA GitHub repository. Then right click on the profile icon in the upper right hand corner of the screen and select “Settings”
 
+[[images/github/01 settings.png]]
+
+4. Click on SSH and GPG keys.
+
+[[images/github/04 copy key2.png]]
+
+5. Click on the “New SSH Key” button.
+
+[[images/github/06 new key.png]]
