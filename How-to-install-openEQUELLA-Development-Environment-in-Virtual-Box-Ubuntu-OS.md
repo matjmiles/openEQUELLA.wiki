@@ -1,6 +1,6 @@
 ### Contents
 
-* [Download Ubuntu Software](###Download Ubuntu Desktop Software)
+* [Download Ubuntu Software](http://cnn.com)
 * Install Oracle Virtual Box VM Software
 * Install sdkman to Run and Manage Java 8	
 * Install Postgresql	
