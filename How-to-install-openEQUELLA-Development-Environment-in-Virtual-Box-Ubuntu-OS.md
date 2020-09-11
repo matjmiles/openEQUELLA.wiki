@@ -596,6 +596,24 @@ NOTE:  You cannot see **.sbtopts** from the file manager. You must access the fi
  
 [[images/postgresql/eq 01 install.png]]
 
+15. Enter the password you created previously when configuring the institution.
 
+[[images/postgresql/eq 10 authenticate.png]]
+
+16. Confirm password
+
+[[images/postgresql/eq 10 confirm password.png]]
+
+17. Institution will be imported. When completed scroll to the bottom of the screen and press “Return to System Management.”
+
+[[images/postgresql/eq 11 return.png]]
+
+18. Login
+
+[[images/postgresql/eq 12 login.png]]
+
+19. Use the login TLE_ADMINISTRATOR with the institution password you created previously.
+
+[[images/postgresql/eq 13 TLE.png]]
 
 
