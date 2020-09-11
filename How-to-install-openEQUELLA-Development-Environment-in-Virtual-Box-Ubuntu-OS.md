@@ -586,9 +586,15 @@ NOTE:  You cannot see **.sbtopts** from the file manager. You must access the fi
 
 [[images/postgresql/eq 04 initialize.png]]
 
-12. Once in the server admin pages, [Click here to download Sample Institution File](https://raw.githubusercontent.com/wiki/matjmiles/openEQUELLA/vanilla-scrubbed-institution.tgz)
- 
+12. Download the sample institution file to your local machine. [Click here to download Sample Institution File](https://raw.githubusercontent.com/wiki/matjmiles/openEQUELLA/vanilla-scrubbed-institution.tgz)
 
+13. Navigate to the location where you downloaded the institution file and import the file. Do not unzip or untar the file.
+
+[[images/postgresql/add institution.png]]
+
+14. Configure the institution. I have chosen port 8080 as to not conflict with port 80 which is the default port for http protocol. Add a password Click “Import new Institution.”
+ 
+[[images/postgresql/eq 01 install.png]]
 
 
 
