@@ -586,7 +586,7 @@ NOTE:  You cannot see **.sbtopts** from the file manager. You must access the fi
 
 [[images/postgresql/eq 04 initialize.png]]
 
-12. Once in the server admin pages, [Click here to download institution file](https://github.com/matjmiles/openEQUELLA/vanilla-scrubbed-institution-2020.1.0 (2020.1.0-Stable.OSE)-20200909.tgz)
+12. Once in the server admin pages, [Click here to download institution file](https://raw.githubusercontent.com/wiki/matjmiles/openEQUELLA/vanilla-scrubbed-institution-2020.1.0 (2020.1.0-Stable.OSE)-20200909.tgz)
  
 
 
