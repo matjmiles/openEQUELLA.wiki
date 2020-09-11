@@ -1,6 +1,6 @@
 ### Contents
 
-* [Download Ubuntu Software](#download-ubuntu-software)
+* [Download Ubuntu Software](#download-ubuntu-desktop-software)
 * Install Oracle Virtual Box VM Software
 * Install sdkman to Run and Manage Java 8	
 * Install Postgresql	
@@ -22,7 +22,7 @@
 
 ***
 	
-### <a name="ubuntu">Download Ubuntu Desktop Software</a>
+###Download Ubuntu Desktop Software
 
 1. Click here to download Ubuntu
 
