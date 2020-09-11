@@ -616,4 +616,9 @@ NOTE:  You cannot see **.sbtopts** from the file manager. You must access the fi
 
 [[images/postgresql/eq 13 TLE.png]]
 
+20. Congratulations, you have successfully configured the openEQUELLA dev environment.
+
+[[images/postgresql/eq 13 welcome.png]]
+
+
 
